@@ -1,17 +1,510 @@
 [
   {
-    "word": "Serendipity",
-    "meaning": "The occurrence of events by chance in a happy or beneficial way",
-    "example": "Finding my old friend in the market was pure serendipity."
+    "word": "Update",
+    "meaning": "To give the latest information",
+    "example": "Please give me an update on the project."
   },
   {
-    "word": "Euphoria",
-    "meaning": "A feeling of great happiness or excitement",
-    "example": "She was in a state of euphoria after winning the championship."
+    "word": "Approval",
+    "meaning": "Permission or agreement for something",
+    "example": "We are waiting for the manager’s approval."
   },
   {
-    "word": "Ephemeral",
-    "meaning": "Lasting for a very short time",
-    "example": "The beauty of a rainbow is ephemeral."
+    "word": "Deadline",
+    "meaning": "The latest time by which something must be completed",
+    "example": "The report deadline is tomorrow evening."
+  },
+  {
+    "word": "Meeting",
+    "meaning": "A gathering of people to discuss something",
+    "example": "We have a team meeting at 10 AM."
+  },
+  {
+    "word": "Agenda",
+    "meaning": "A list of items to be discussed at a meeting",
+    "example": "The agenda for today’s meeting includes budget planning."
+  },
+  {
+    "word": "Feedback",
+    "meaning": "Information or opinions about how someone did their work",
+    "example": "The boss gave positive feedback on my presentation."
+  },
+  {
+    "word": "Colleague",
+    "meaning": "A person you work with",
+    "example": "I went to lunch with my colleague."
+  },
+  {
+    "word": "Boss",
+    "meaning": "The person in charge at work",
+    "example": "My boss asked me to finish the task quickly."
+  },
+  {
+    "word": "Teamwork",
+    "meaning": "Working together as a group to achieve something",
+    "example": "Teamwork helped us finish the project on time."
+  },
+  {
+    "word": "Promotion",
+    "meaning": "A move to a higher position at work",
+    "example": "She got a promotion to senior manager."
+  },
+  {
+    "word": "Salary",
+    "meaning": "The money paid to an employee regularly",
+    "example": "His monthly salary was credited today."
+  },
+  {
+    "word": "Leave",
+    "meaning": "Time off from work",
+    "example": "I applied for two days of leave."
+  },
+  {
+    "word": "Client",
+    "meaning": "A customer who uses services of a company",
+    "example": "The client was happy with our service."
+  },
+  {
+    "word": "Project",
+    "meaning": "A planned piece of work with a goal",
+    "example": "The team is working on a new project."
+  },
+  {
+    "word": "Presentation",
+    "meaning": "Showing information to an audience",
+    "example": "I have a presentation to give tomorrow."
+  },
+  {
+    "word": "Training",
+    "meaning": "The process of learning new skills for work",
+    "example": "New employees must attend training sessions."
+  },
+  {
+    "word": "Task",
+    "meaning": "A piece of work that needs to be done",
+    "example": "I finished the assigned task today."
+  },
+  {
+    "word": "Report",
+    "meaning": "A written or spoken account of something",
+    "example": "He submitted the monthly sales report."
+  },
+  {
+    "word": "Target",
+    "meaning": "A goal to be achieved",
+    "example": "The sales team met their monthly target."
+  },
+  {
+    "word": "Schedule",
+    "meaning": "A plan that shows when activities will happen",
+    "example": "Our meeting is on the schedule for Monday."
+  },
+  {
+    "word": "Deadline",
+    "meaning": "Time limit for finishing work",
+    "example": "The deadline for the assignment is Friday."
+  },
+  {
+    "word": "Document",
+    "meaning": "A written record or file",
+    "example": "Please sign the document before sending."
+  },
+  {
+    "word": "Email",
+    "meaning": "Electronic message sent over the internet",
+    "example": "I received an important email from HR."
+  },
+  {
+    "word": "Minutes",
+    "meaning": "Notes of a meeting",
+    "example": "The secretary wrote the minutes of the meeting."
+  },
+  {
+    "word": "Conference",
+    "meaning": "A large meeting for discussion",
+    "example": "He attended a business conference in Delhi."
+  },
+  {
+    "word": "Discussion",
+    "meaning": "Talking about something to make a decision",
+    "example": "The discussion lasted for an hour."
+  },
+  {
+    "word": "Manager",
+    "meaning": "A person responsible for controlling a team",
+    "example": "The manager assigned me a new task."
+  },
+  {
+    "word": "Decision",
+    "meaning": "A choice made after thinking",
+    "example": "We need to make a decision on the vendor."
+  },
+  {
+    "word": "Deadline",
+    "meaning": "The time by which work must be done",
+    "example": "The deadline for submission is 5 PM today."
+  },
+  {
+    "word": "Performance",
+    "meaning": "How well someone does their work",
+    "example": "Her performance in the last quarter was excellent."
+  },
+  {
+    "word": "Workload",
+    "meaning": "Amount of work that has to be done",
+    "example": "His workload increased after the new project started."
+  },
+  {
+    "word": "Attendance",
+    "meaning": "The act of being present at work",
+    "example": "Her attendance this year has been excellent."
+  },
+  {
+    "word": "Overtime",
+    "meaning": "Work done after regular hours",
+    "example": "We had to do overtime to finish the task."
+  },
+  {
+    "word": "Assignment",
+    "meaning": "A specific job given to someone",
+    "example": "The teacher gave an assignment to the students."
+  },
+  {
+    "word": "Budget",
+    "meaning": "An estimate of income and expenses",
+    "example": "The finance team is preparing the budget."
+  },
+  {
+    "word": "Resource",
+    "meaning": "Something that can be used to complete work",
+    "example": "Manpower is our most valuable resource."
+  },
+  {
+    "word": "Meeting Room",
+    "meaning": "A space used for meetings",
+    "example": "The meeting room is booked till 3 PM."
+  },
+  {
+    "word": "Deadline Extension",
+    "meaning": "Extra time given for a task",
+    "example": "We requested a deadline extension."
+  },
+  {
+    "word": "Performance Review",
+    "meaning": "Evaluation of an employee’s work",
+    "example": "My performance review is next week."
+  },
+  {
+    "word": "Notice",
+    "meaning": "Information given in advance",
+    "example": "We received a notice about the holiday."
+  },
+  {
+    "word": "Office Hours",
+    "meaning": "The regular working time of a company",
+    "example": "Office hours are from 9 AM to 6 PM."
+  },
+  {
+    "word": "Resignation",
+    "meaning": "Formal act of leaving a job",
+    "example": "He submitted his resignation letter yesterday."
+  },
+  {
+    "word": "Vacancy",
+    "meaning": "An available job position",
+    "example": "There is a vacancy for a software engineer."
+  },
+  {
+    "word": "Hiring",
+    "meaning": "The act of giving someone a job",
+    "example": "The company is hiring new graduates."
+  },
+  {
+    "word": "Internship",
+    "meaning": "Temporary work for students to gain experience",
+    "example": "She did a summer internship in a bank."
+  },
+  {
+    "word": "Bonus",
+    "meaning": "Extra payment given in addition to salary",
+    "example": "The company announced a Diwali bonus."
+  },
+  {
+    "word": "Policy",
+    "meaning": "A set of rules followed at work",
+    "example": "The leave policy was updated last month."
+  },
+  {
+    "word": "Guideline",
+    "meaning": "A rule or instruction for doing something",
+    "example": "The company issued safety guidelines."
+  },
+  {
+    "word": "Strategy",
+    "meaning": "A plan of action to achieve goals",
+    "example": "The sales strategy improved our revenue."
+  },
+  {
+    "word": "Workplace",
+    "meaning": "The place where people work",
+    "example": "The workplace environment is friendly here."
+  },
+  {
+    "word": "Promotion Letter",
+    "meaning": "An official letter for job promotion",
+    "example": "He received his promotion letter yesterday."
+  },
+  {
+    "word": "Update",
+    "meaning": "To give the latest information",
+    "example": "Please update me on the project status."
+  },
+  {
+    "word": "Deadline",
+    "meaning": "The final date to complete a task",
+    "example": "We must finish this report before the deadline."
+  },
+  {
+    "word": "Meeting",
+    "meaning": "A gathering for discussion",
+    "example": "The manager called a meeting at 11 AM."
+  },
+  {
+    "word": "Agenda",
+    "meaning": "List of items to be discussed",
+    "example": "The agenda for today is focused on sales targets."
+  },
+  {
+    "word": "Presentation",
+    "meaning": "A talk with slides to share ideas",
+    "example": "He gave a presentation on the new product."
+  },
+  {
+    "word": "Approval",
+    "meaning": "Permission to go ahead",
+    "example": "We need the boss’s approval for this budget."
+  },
+  {
+    "word": "Report",
+    "meaning": "A written account of something",
+    "example": "I submitted the monthly sales report."
+  },
+  {
+    "word": "File",
+    "meaning": "A collection of documents or data",
+    "example": "The HR file is stored in the cabinet."
+  },
+  {
+    "word": "Memo",
+    "meaning": "A short official note",
+    "example": "The HR sent a memo about holiday rules."
+  },
+  {
+    "word": "Client",
+    "meaning": "A customer receiving services",
+    "example": "The company met with an important client today."
+  },
+  {
+    "word": "Project",
+    "meaning": "Work planned for a specific goal",
+    "example": "We are starting a new project next month."
+  },
+  {
+    "word": "Colleague",
+    "meaning": "A person you work with",
+    "example": "She is my colleague from the finance team."
+  },
+  {
+    "word": "Manager",
+    "meaning": "A person in charge of a team",
+    "example": "The manager reviewed our performance."
+  },
+  {
+    "word": "Teamwork",
+    "meaning": "Working together as a group",
+    "example": "Good teamwork helps us finish tasks faster."
+  },
+  {
+    "word": "Task",
+    "meaning": "A piece of work to do",
+    "example": "My task today is to check invoices."
+  },
+  {
+    "word": "Schedule",
+    "meaning": "A planned timetable",
+    "example": "The training is on the schedule for Friday."
+  },
+  {
+    "word": "Training",
+    "meaning": "Learning new skills for work",
+    "example": "New employees must attend training."
+  },
+  {
+    "word": "Workshop",
+    "meaning": "A session for practical learning",
+    "example": "The company arranged a workshop on leadership."
+  },
+  {
+    "word": "Performance",
+    "meaning": "How well someone works",
+    "example": "Her performance has improved this quarter."
+  },
+  {
+    "word": "Bonus",
+    "meaning": "Extra money given as reward",
+    "example": "Employees received a festival bonus."
+  },
+  {
+    "word": "Salary",
+    "meaning": "Monthly payment for work",
+    "example": "His salary is credited on the 1st of every month."
+  },
+  {
+    "word": "Promotion",
+    "meaning": "Getting a higher position at work",
+    "example": "She got a promotion after two years."
+  },
+  {
+    "word": "Resign",
+    "meaning": "To leave a job",
+    "example": "He decided to resign from the company."
+  },
+  {
+    "word": "Leave",
+    "meaning": "Time off from work",
+    "example": "I applied for casual leave tomorrow."
+  },
+  {
+    "word": "Overtime",
+    "meaning": "Extra work done beyond office hours",
+    "example": "He was paid for overtime work."
+  },
+  {
+    "word": "Shift",
+    "meaning": "Work period in a day",
+    "example": "She works in the night shift."
+  },
+  {
+    "word": "Contract",
+    "meaning": "An agreement between two parties",
+    "example": "The company signed a contract with the vendor."
+  },
+  {
+    "word": "Vendor",
+    "meaning": "A person or company selling goods",
+    "example": "The vendor supplied office furniture."
+  },
+  {
+    "word": "Invoice",
+    "meaning": "A bill for goods or services",
+    "example": "We received the invoice from the supplier."
+  },
+  {
+    "word": "Budget",
+    "meaning": "A plan for money use",
+    "example": "The team prepared the yearly budget."
+  },
+  {
+    "word": "Expense",
+    "meaning": "Money spent for something",
+    "example": "Travel expenses must be approved."
+  },
+  {
+    "word": "Revenue",
+    "meaning": "Money earned by a company",
+    "example": "The company’s revenue increased this year."
+  },
+  {
+    "word": "Profit",
+    "meaning": "Money left after expenses",
+    "example": "The company made a profit of 10 lakh rupees."
+  },
+  {
+    "word": "Loss",
+    "meaning": "When expenses are more than earnings",
+    "example": "The business faced a loss last quarter."
+  },
+  {
+    "word": "Target",
+    "meaning": "Goal to achieve",
+    "example": "The sales team achieved their target."
+  },
+  {
+    "word": "Growth",
+    "meaning": "Increase or improvement",
+    "example": "There was strong growth in exports."
+  },
+  {
+    "word": "Deal",
+    "meaning": "An agreement in business",
+    "example": "The company closed a big deal yesterday."
+  },
+  {
+    "word": "Offer",
+    "meaning": "Proposal or discount",
+    "example": "They accepted the job offer."
+  },
+  {
+    "word": "Order",
+    "meaning": "Request to buy goods",
+    "example": "The company placed an order for laptops."
+  },
+  {
+    "word": "Delivery",
+    "meaning": "Bringing goods to a place",
+    "example": "The delivery will arrive tomorrow."
+  },
+  {
+    "word": "Stock",
+    "meaning": "Goods available in store",
+    "example": "The stock of printers is low."
+  },
+  {
+    "word": "Meeting Room",
+    "meaning": "Room for official discussions",
+    "example": "We booked the meeting room for 2 PM."
+  },
+  {
+    "word": "Conference",
+    "meaning": "Large formal meeting",
+    "example": "She attended a business conference in Delhi."
+  },
+  {
+    "word": "Seminar",
+    "meaning": "Educational meeting",
+    "example": "The seminar was about digital marketing."
+  },
+  {
+    "word": "Delegate",
+    "meaning": "A representative in a meeting",
+    "example": "The company sent delegates to the conference."
+  },
+  {
+    "word": "Official",
+    "meaning": "Related to formal work",
+    "example": "We had an official email from the boss."
+  },
+  {
+    "word": "Document",
+    "meaning": "A written paper or file",
+    "example": "Please submit your ID document."
+  },
+  {
+    "word": "Signature",
+    "meaning": "A person’s written name",
+    "example": "The cheque needs your signature."
+  },
+  {
+    "word": "Stamp",
+    "meaning": "A mark for approval",
+    "example": "The office put a stamp on the agreement."
+  },
+  {
+    "word": "Copy",
+    "meaning": "Duplicate of something",
+    "example": "I made a copy of the letter."
   }
 ]
+
+
+
